@@ -5,3 +5,6 @@ The skills in this repository were learned from the following public sources. Ea
 - `skills/data-visualization/SKILL.md` — source: https://ai-powered.com/skills/data-visualization-infrasity-labs (MIT)
 - `skills/spaced-recall/SKILL.md` — source: https://skillmd.com/skills/andresnator/spaced-recall (MIT)
 - `skills/frontend-ui-engineering/SKILL.md` — source: https://alyn.dev/skills/frontend-ui-engineering (MIT)
+- `skills/quiz-generator/SKILL.md` — source: https://agentlefs.com/context/nisarth/claude-skills-store/skills/education/quiz-generator/SKILL.md (MIT)
+- `skills/data-quality/SKILL.md` — source: https://agentlefs.com/context/nimadorostkar/Claude-Skills-collection/skills/data/data-quality/SKILL.md (MIT)
+- `skills/game-playtest-planning/SKILL.md` — source: https://www.skillsdirectory.com/skills/hashgraph-online-game-playtest-planning (MIT)
