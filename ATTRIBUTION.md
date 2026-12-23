@@ -11,3 +11,5 @@ The skills in this repository were learned from the following public sources. Ea
 - `skills/flashcard-generator/SKILL.md` — source: https://agentlefs.com/context/JayRHa/AgentSkills/flashcard-generator/SKILL.md (MIT)
 - `skills/plain-language/SKILL.md` — source: https://dev.agentlefs.com/context/arjunprabhulal/agent-skills/skills/docs/plain-language/SKILL.md (MIT)
 - `skills/onboarding/SKILL.md` — source: https://alyn.dev/skills/onboarding (MIT)
+- `skills/language-tutor/SKILL.md` — source: https://www.groksearcher.com/agents/language-tutor (MIT; references not included)
+- `skills/story-script/SKILL.md` — source: https://github.com/ANVEAI/motion-pack/blob/main/skills/story-script/SKILL.md (MIT; references and tools not included)
