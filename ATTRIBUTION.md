@@ -13,3 +13,5 @@ The skills in this repository were learned from the following public sources. Ea
 - `skills/onboarding/SKILL.md` — source: https://alyn.dev/skills/onboarding (MIT)
 - `skills/language-tutor/SKILL.md` — source: https://www.groksearcher.com/agents/language-tutor (MIT; references not included)
 - `skills/story-script/SKILL.md` — source: https://github.com/ANVEAI/motion-pack/blob/main/skills/story-script/SKILL.md (MIT; references and tools not included)
+- `skills/point-first/SKILL.md` — source: https://github.com/marvinrez/point-first (MIT)
+- `skills/enterprise-admin-ui/SKILL.md` — source: https://github.com/vietIT2002/enterprise-admin-ui (MIT)
