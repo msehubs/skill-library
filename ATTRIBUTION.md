@@ -15,3 +15,5 @@ The skills in this repository were learned from the following public sources. Ea
 - `skills/story-script/SKILL.md` — source: https://github.com/ANVEAI/motion-pack/blob/main/skills/story-script/SKILL.md (MIT; references and tools not included)
 - `skills/point-first/SKILL.md` — source: https://github.com/marvinrez/point-first (MIT)
 - `skills/enterprise-admin-ui/SKILL.md` — source: https://github.com/vietIT2002/enterprise-admin-ui (MIT)
+- `skills/core-web-vitals/SKILL.md` — source: https://github.com/addyosmani/web-quality-skills (MIT)
+- `skills/level-design/SKILL.md` — source: https://github.com/fcsouza/agent-skills (MIT)
