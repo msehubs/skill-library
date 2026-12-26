@@ -17,3 +17,5 @@ The skills in this repository were learned from the following public sources. Ea
 - `skills/enterprise-admin-ui/SKILL.md` — source: https://github.com/vietIT2002/enterprise-admin-ui (MIT)
 - `skills/core-web-vitals/SKILL.md` — source: https://github.com/addyosmani/web-quality-skills (MIT)
 - `skills/level-design/SKILL.md` — source: https://github.com/fcsouza/agent-skills (MIT)
+- `skills/ux-writing/SKILL.md` — source: https://github.com/humbleteam/ux-writing (MIT)
+- `skills/game-design/SKILL.md` — source: https://github.com/ericrisco/rsc-harness (MIT)
