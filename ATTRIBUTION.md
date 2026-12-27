@@ -19,3 +19,5 @@ The skills in this repository were learned from the following public sources. Ea
 - `skills/level-design/SKILL.md` — source: https://github.com/fcsouza/agent-skills (MIT)
 - `skills/ux-writing/SKILL.md` — source: https://github.com/humbleteam/ux-writing (MIT)
 - `skills/game-design/SKILL.md` — source: https://github.com/ericrisco/rsc-harness (MIT)
+- `skills/information-architecture/SKILL.md` — source: https://github.com/dembrandt/dembrandt-skills (MIT)
+- `skills/game-storytelling/SKILL.md` — source: https://github.com/ericrisco/rsc-harness (MIT)
