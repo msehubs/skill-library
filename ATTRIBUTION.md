@@ -21,3 +21,5 @@ The skills in this repository were learned from the following public sources. Ea
 - `skills/game-design/SKILL.md` — source: https://github.com/ericrisco/rsc-harness (MIT)
 - `skills/information-architecture/SKILL.md` — source: https://github.com/dembrandt/dembrandt-skills (MIT)
 - `skills/game-storytelling/SKILL.md` — source: https://github.com/ericrisco/rsc-harness (MIT)
+- `skills/notifications-and-recovery/SKILL.md` — source: https://github.com/dembrandt/dembrandt-skills (MIT)
+- `skills/agent-state-machine/SKILL.md` — source: https://github.com/aka-kika/akakika-skills (MIT)
