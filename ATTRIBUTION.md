@@ -26,3 +26,4 @@ The skills in this repository were learned from the following public sources. Ea
 - `skills/data-display-and-selection/SKILL.md` — source: https://github.com/dembrandt/dembrandt-skills (MIT)
 - `skills/learning-science/SKILL.md` — source: https://github.com/Muvon/octomind-tap (Apache-2.0)
 - `skills/skill-forge/SKILL.md` — Skill 鑄劍師 by Gifsaint (令狐AI複利實驗室) (MIT; references not included)
+- `skills/skill-repo-push/SKILL.md` — original work, no public source
