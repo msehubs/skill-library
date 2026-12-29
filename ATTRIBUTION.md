@@ -23,3 +23,5 @@ The skills in this repository were learned from the following public sources. Ea
 - `skills/game-storytelling/SKILL.md` — source: https://github.com/ericrisco/rsc-harness (MIT)
 - `skills/notifications-and-recovery/SKILL.md` — source: https://github.com/dembrandt/dembrandt-skills (MIT)
 - `skills/agent-state-machine/SKILL.md` — source: https://github.com/aka-kika/akakika-skills (MIT)
+- `skills/data-display-and-selection/SKILL.md` — source: https://github.com/dembrandt/dembrandt-skills (MIT)
+- `skills/learning-science/SKILL.md` — source: https://github.com/Muvon/octomind-tap (Apache-2.0)
