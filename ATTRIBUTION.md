@@ -27,3 +27,5 @@ The skills in this repository were learned from the following public sources. Ea
 - `skills/learning-science/SKILL.md` — source: https://github.com/Muvon/octomind-tap (Apache-2.0)
 - `skills/skill-forge/SKILL.md` — Skill 鑄劍師 by Gifsaint (令狐AI複利實驗室) (MIT; references not included)
 - `skills/skill-repo-push/SKILL.md` — original work, no public source
+- `skills/ux-search/SKILL.md` — source: https://github.com/Uxcel-Lab/product-skills (MIT)
+- `skills/background-jobs/SKILL.md` — source: https://github.com/nahid-sparktales/agent-dispatcher (MIT)
