@@ -31,3 +31,4 @@ The skills in this repository were learned from the following public sources. Ea
 - `skills/background-jobs/SKILL.md` — source: https://github.com/nahid-sparktales/agent-dispatcher (MIT)
 - `skills/ux-state-coverage/SKILL.md` — source: https://github.com/chinthakat/agent-skills (MIT)
 - `skills/data-change-script/SKILL.md` — source: https://github.com/chinthakat/agent-skills (MIT)
+- `skills/taiwan-life-info/SKILL.md` — original work; data service: https://life.penguindriver.com/ (keyless MCP, third-party aggregator)
