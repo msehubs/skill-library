@@ -29,3 +29,5 @@ The skills in this repository were learned from the following public sources. Ea
 - `skills/skill-repo-push/SKILL.md` — original work, no public source
 - `skills/ux-search/SKILL.md` — source: https://github.com/Uxcel-Lab/product-skills (MIT)
 - `skills/background-jobs/SKILL.md` — source: https://github.com/nahid-sparktales/agent-dispatcher (MIT)
+- `skills/ux-state-coverage/SKILL.md` — source: https://github.com/chinthakat/agent-skills (MIT)
+- `skills/data-change-script/SKILL.md` — source: https://github.com/chinthakat/agent-skills (MIT)
