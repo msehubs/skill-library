@@ -34,3 +34,5 @@ The skills in this repository were learned from the following public sources. Ea
 - `skills/taiwan-life-info/SKILL.md` — original work; data service: https://life.penguindriver.com/ (keyless MCP, third-party aggregator)
 - `skills/flow-settings/SKILL.md` — source: https://github.com/jpoindexter/ux-flow-skills (MIT)
 - `skills/game-balance-audit/SKILL.md` — source: https://github.com/chugligames/game-balance-audit (MIT)
+- `skills/offline-first-sync/SKILL.md` — source: https://github.com/chinthakat/agent-skills (MIT)
+- `skills/chart-honesty/SKILL.md` — source: https://github.com/raghuramsirigiri/raghuram-skills (MIT)
